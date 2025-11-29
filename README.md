@@ -6,11 +6,9 @@
 
 <div align="left">
  
-## Hello, Welcome to my profile 👋
+## Hey there 👋
 
-I'm thrilled to have you here. As a game development student, I'm diving headfirst into the game development process, a journey that not only involves crafting virtual worlds but also collaborating with diverse teams. My passion for programming fuels my creative drive, as I explore the intricacies of turning code into captivating experiences.
-
-Beyond the realms of game development, my interests span a wide spectrum of creative and technical domains. I'm not only captivated by programming itself, but I also express my creativity through graphic design, a hobby that allows me to transform ideas into visually engaging realities. Whether it's breathing life into lines of code or weaving graphics together, I find joy in the art of creation
+I'm a full-stack developer who primarily works with Laravel for backend systems and recently expanded into mobile development with Flutter. I'm not tied to any specific stack - I learn whatever's needed to build the right solution.
 
 ## Languages i use
 [![My Skills](https://skillicons.dev/icons?i=js,html,css,php,python,cpp,cs)](https://skillicons.dev)

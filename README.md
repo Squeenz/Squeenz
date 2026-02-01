@@ -10,10 +10,4 @@
 
 I'm a full-stack developer who primarily works with Laravel for backend systems and recently expanded into mobile development with Flutter. I'm not tied to any specific stack - I learn whatever's needed to build the right solution.
 
-## Languages i use
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,php,python,cpp,cs)](https://skillicons.dev)
- 
- ## Tools and Frameworks i use
- [![My Skills](https://skillicons.dev/icons?i=unity,unreal,laravel,net,vue)](https://skillicons.dev)
- 
 </div>

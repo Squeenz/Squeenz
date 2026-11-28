@@ -1,7 +1,7 @@
 ##
 <div align="center">
-<img height="260em" src="https://github-stats-extended.vercel.app/api?username=squeenz&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-<img height="260em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=squeenz&size_weight=0.5&count_weight=0.5&theme=algolia"/>
+<img height="180em" src="https://github-stats-extended.vercel.app/api?username=squeenz&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
+<img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=squeenz&size_weight=0.5&count_weight=0.5&theme=algolia"/>
 </div>
 
 <div align="left">
